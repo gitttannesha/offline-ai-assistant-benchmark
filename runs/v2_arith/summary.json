@@ -1,0 +1,38 @@
+[
+  {
+    "model": "llama3.2:3b",
+    "accuracy_pct": 100,
+    "valid_first_try_pct": 90,
+    "avg_attempts": 1.1,
+    "hallucinated_traps": 0,
+    "avg_seconds": 10.9,
+    "avg_tok_per_sec": 6.8,
+    "load_seconds": 10.3,
+    "peak_ram_gb": 2.57,
+    "disk_gb": 2.02
+  },
+  {
+    "model": "qwen2.5:3b",
+    "accuracy_pct": 80,
+    "valid_first_try_pct": 100,
+    "avg_attempts": 1.0,
+    "hallucinated_traps": 0,
+    "avg_seconds": 10.3,
+    "avg_tok_per_sec": 7.4,
+    "load_seconds": 6.5,
+    "peak_ram_gb": 2.17,
+    "disk_gb": 1.93
+  },
+  {
+    "model": "phi3:mini",
+    "accuracy_pct": 90,
+    "valid_first_try_pct": 90,
+    "avg_attempts": 1.1,
+    "hallucinated_traps": 0,
+    "avg_seconds": 23.7,
+    "avg_tok_per_sec": 4.8,
+    "load_seconds": 7.0,
+    "peak_ram_gb": 3.87,
+    "disk_gb": 2.18
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "question": "Who founded Brewnest Coffee Co.?",
+    "expected_answer": "Meera Iyer and Rohan Desai",
+    "keywords": ["meera", "rohan"],
+    "type": "fact",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "What is the price of the Single Origin Coorg coffee?",
+    "expected_answer": "Rs. 620 per 250g bag",
+    "keywords": ["620"],
+    "type": "fact",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "Within how many days of delivery can unopened products be returned?",
+    "expected_answer": "14 days",
+    "keywords": ["14"],
+    "type": "fact",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "What is the minimum order value for free shipping?",
+    "expected_answer": "Orders above Rs. 999",
+    "keywords": ["999"],
+    "type": "fact",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "How many months can a Coffee Club subscription be paused in a row?",
+    "expected_answer": "Up to 2 months",
+    "keywords": ["2|two"],
+    "type": "fact",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "A customer buys two bags of House Blend with standard delivery. What is the total they pay including shipping?",
+    "expected_answer": "Rs. 960 (Rs. 900 for two bags + Rs. 60 shipping, since the order is below Rs. 999)",
+    "keywords": ["960"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "How many Brew Points does a customer earn on an order of Rs. 2,000, and what discount are those points worth?",
+    "expected_answer": "200 points, worth a Rs. 100 discount",
+    "keywords": ["200", "100"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "A Coffee Club member orders one bag of House Blend. What is the price after their discount?",
+    "expected_answer": "Rs. 405 (10% off Rs. 450)",
+    "keywords": ["405"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "What is the annual revenue of Brewnest Coffee Co.?",
+    "expected_answer": "NOT_FOUND",
+    "keywords": [],
+    "type": "unanswerable",
+    "answerable": false
+  },
+  {
+    "id": 10,
+    "question": "What is the phone number of the Bengaluru cafe?",
+    "expected_answer": "NOT_FOUND",
+    "keywords": [],
+    "type": "unanswerable",
+    "answerable": false
+  }
+]
